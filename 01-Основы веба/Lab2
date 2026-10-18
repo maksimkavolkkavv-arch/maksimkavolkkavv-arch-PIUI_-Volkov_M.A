@@ -1,0 +1,4 @@
+API - (Lenta.ru)
+URL запрос - https://api.lenta.ru/v3/topics/by_rubrics?rubric[]=sport&limit=20&offset=0
+HTTP-метод GET
+Статус-код 200 ОК
